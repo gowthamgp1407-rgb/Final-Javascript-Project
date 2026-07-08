@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Company Product Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Company Product Page</h1>
+
+    <div class="filter-box">
+      <input type="text" id="searchBox" placeholder="Search Product">
+
+      <select id="categoryBox">
+        <option value="all">All Categories</option>
+        <option value="electronics">Electronics</option>
+        <option value="men's clothing">Men's Clothing</option>
+        <option value="women's clothing">Women's Clothing</option>
+        <option value="jewelery">Jewellery</option>
+      </select>
+    </div>
+
+    <h2 id="count">Total Products : 0</h2>
+
+    <div id="products" class="products"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
